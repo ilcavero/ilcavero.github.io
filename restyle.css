@@ -164,6 +164,10 @@ input[type="number"]::-webkit-outer-spin-button{
   height:1.6rem;
   cursor:pointer;
 }
+/* Chrome reserves the stepper's width on the right but still centres the value
+   in that reduced box, which pulls digits ~8px left of centre. text-indent of
+   twice that puts them back on the box centre (labels above are truly centred). */
+input[type="number"]{ text-indent:16px; }
 
 /* the inline "set size" field reads as a small chip inside the sentence */
 p input{
